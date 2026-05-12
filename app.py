@@ -3,7 +3,7 @@ import google.generativeai as genai
 from PIL import Image
 
 # Configure Gemini API
-genai.configure(api_key="AIzaSyADP-3I-Egza7etLygR6Buaoin0ywgCp_U")
+genai.configure(api_key="your_api_key")
 
 # Load Gemini model
 model = genai.GenerativeModel("models/gemini-2.0-flash")
